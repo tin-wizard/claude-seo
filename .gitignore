@@ -116,7 +116,9 @@ SEO-Audit-Report-*.xlsx
 *.age
 
 # Claude Code local config (project-specific permissions, not for repo)
-.claude/
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
 .superpowers/
 
 # Local credential config (matomo.json etc., harness-independent API tokens)
@@ -200,3 +202,7 @@ id_ed25519.*
 # Local scratch and generated decks (never shipped)
 tmp/
 outputs/
+
+# CodeGraph index: built per checkout, never committed
+.codegraph/
+.claude/.session-start-hash
